@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Engineering Capability Schematic — AI and Vector Systems, Mobile and Native Desktop, Full-Stack Web and Cloud">
+  <defs>
+    <pattern id="cap-minor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="cap-major-grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#cap-minor-grid)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="410" rx="12" fill="#070c14"/>
+  <rect width="1200" height="410" rx="12" fill="url(#cap-major-grid)"/>
+
+  <!-- Frame & Registration Ticks -->
+  <rect x="16" y="16" width="1168" height="378" rx="8" fill="none" stroke="#2d4263" stroke-width="1.5"/>
+  <g stroke="#38bdf8" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M 16 34 L 16 16 L 34 16"/>
+    <path d="M 1166 16 L 1184 16 L 1184 34"/>
+    <path d="M 16 376 L 16 394 L 34 394"/>
+    <path d="M 1166 394 L 1184 394 L 1184 376"/>
+  </g>
+
+  <!-- Header Strip -->
+  <text x="48" y="48" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8">ARCH // CAPABILITY SCHEMATIC · 3-PILLAR SYSTEM MATRIX</text>
+  <text x="1152" y="48" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">SCALE // 1:1 PRODUCTION ARCHITECTURE</text>
+  <line x1="48" y1="64" x2="1152" y2="64" stroke="#1e2d44" stroke-width="1"/>
+
+  <!-- Pillar 1: AI & Vector Systems -->
+  <g transform="translate(48, 82)">
+    <rect width="352" height="236" rx="6" fill="#0e1624" stroke="#2d4263" stroke-width="1.2"/>
+    <line x1="0" y1="42" x2="352" y2="42" stroke="#1e2d44" stroke-width="1"/>
+    <circle cx="20" cy="21" r="4" fill="#38bdf8"/>
+    <text x="32" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">01 // AI &amp; VECTOR SYSTEMS</text>
+
+    <text x="20" y="68" fill="#f1f5f9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Local-First AI &amp; Vision</text>
+
+    <g fill="#cbd5e1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+      <text x="20" y="98">› Native Vector DB Manager (15 Engines)</text>
+      <text x="20" y="122">› Multi-Gateway AI Catalog &amp; Probing</text>
+      <text x="20" y="146">› OpenCV 4 + ONNX ArcFace 1:N Pipeline</text>
+      <text x="20" y="170">› ChromaDB HNSW + MediaPipe 468-Mesh</text>
+      <text x="20" y="194">› Production RAG &amp; Grounded Citations</text>
+    </g>
+
+    <rect x="16" y="206" width="320" height="22" rx="3" fill="#152033" stroke="#1e2d44" stroke-width="1"/>
+    <text x="176" y="221" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">PYTHON · RUST · ONNX · CHROMA · FASTAPI</text>
+  </g>
+
+  <!-- Pillar 2: Mobile & Native Desktop -->
+  <g transform="translate(424, 82)">
+    <rect width="352" height="236" rx="6" fill="#0e1624" stroke="#2d4263" stroke-width="1.2"/>
+    <line x1="0" y1="42" x2="352" y2="42" stroke="#1e2d44" stroke-width="1"/>
+    <circle cx="20" cy="21" r="4" fill="#38bdf8"/>
+    <text x="32" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">02 // MOBILE &amp; NATIVE DESKTOP</text>
+
+    <text x="20" y="68" fill="#f1f5f9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Hardware-Grade Clients</text>
+
+    <g fill="#cbd5e1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+      <text x="20" y="98">› Flutter &amp; BLoC Production Apps (5+ Yrs)</text>
+      <text x="20" y="122">› 200+ Sunmi NFC POS Field Devices</text>
+      <text x="20" y="146">› Tauri v2 + Rust 3-OS Desktop Apps</text>
+      <text x="20" y="170">› Swift &amp; Kotlin (Jetpack Compose / MVVM)</text>
+      <text x="20" y="194">› Offline ML Kit OCR &amp; OS Keyring Vaults</text>
+    </g>
+
+    <rect x="16" y="206" width="320" height="22" rx="3" fill="#152033" stroke="#1e2d44" stroke-width="1"/>
+    <text x="176" y="221" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">FLUTTER · TAURI v2 · SWIFT · KOTLIN</text>
+  </g>
+
+  <!-- Pillar 3: Full-Stack Web & Cloud -->
+  <g transform="translate(800, 82)">
+    <rect width="352" height="236" rx="6" fill="#0e1624" stroke="#2d4263" stroke-width="1.2"/>
+    <line x1="0" y1="42" x2="352" y2="42" stroke="#1e2d44" stroke-width="1"/>
+    <circle cx="20" cy="21" r="4" fill="#38bdf8"/>
+    <text x="32" y="25" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">03 // FULL-STACK WEB &amp; CLOUD</text>
+
+    <text x="20" y="68" fill="#f1f5f9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Type-Safe Systems &amp; Ops</text>
+
+    <g fill="#cbd5e1" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+      <text x="20" y="98">› Next.js App Router, React 19 &amp; TypeScript</text>
+      <text x="20" y="122">› FastAPI &amp; .NET Production Backends</text>
+      <text x="20" y="146">› PostgreSQL / Supabase &amp; MySQL Schemas</text>
+      <text x="20" y="170">› Cloudflare R2 Storage &amp; Headless CMS</text>
+      <text x="20" y="194">› Docker Compose &amp; GitHub Actions CI/CD</text>
+    </g>
+
+    <rect x="16" y="206" width="320" height="22" rx="3" fill="#152033" stroke="#1e2d44" stroke-width="1"/>
+    <text x="176" y="221" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">NEXT.JS · TYPESCRIPT · POSTGRES · DOCKER</text>
+  </g>
+
+  <!-- Signal Bus Connectors -->
+  <g stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" fill="none">
+    <line x1="224" y1="318" x2="224" y2="338"/>
+    <line x1="600" y1="318" x2="600" y2="350"/>
+    <line x1="976" y1="318" x2="976" y2="338"/>
+    <line x1="224" y1="338" x2="976" y2="338"/>
+  </g>
+  <circle cx="224" cy="318" r="3" fill="#38bdf8"/>
+  <circle cx="600" cy="318" r="3" fill="#38bdf8"/>
+  <circle cx="976" cy="318" r="3" fill="#38bdf8"/>
+
+  <!-- Delivery Bus Bar -->
+  <rect x="48" y="348" width="1104" height="32" rx="4" fill="#0e1624" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="600" y="368" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
+    DELIVERY BUS // END-TO-END OWNERSHIP · ZERO-TELEMETRY SECURITY · SUB-SECOND UX · CI/CD AUTOMATED
+  </text>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Wunna Kyaw (HeronKyaw) — AI Systems, Cross-Platform Mobile and Native Desktop Engineer Blueprint Banner">
+  <defs>
+    <pattern id="bp-minor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#38bdf8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <pattern id="bp-major-grid" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#bp-minor-grid)"/>
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="bp-glow" cx="82%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070c14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bp-accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Blueprint Canvas -->
+  <rect width="1200" height="320" rx="12" fill="#070c14"/>
+  <rect width="1200" height="320" rx="12" fill="url(#bp-major-grid)"/>
+  <rect width="1200" height="320" rx="12" fill="url(#bp-glow)"/>
+
+  <!-- Outer & Inner Hairline Frame -->
+  <rect x="16" y="16" width="1168" height="288" rx="8" fill="none" stroke="#2d4263" stroke-width="1.5"/>
+  <rect x="24" y="24" width="1152" height="272" rx="4" fill="none" stroke="#1e2d44" stroke-width="1"/>
+
+  <!-- Architectural Corner Registration Ticks -->
+  <g stroke="#38bdf8" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M 16 36 L 16 16 L 36 16"/>
+    <path d="M 1164 16 L 1184 16 L 1184 36"/>
+    <path d="M 16 284 L 16 304 L 36 304"/>
+    <path d="M 1164 304 L 1184 304 L 1184 284"/>
+  </g>
+
+  <!-- Top Technical Metadata Bar -->
+  <circle cx="54" cy="49" r="4" fill="#38bdf8"/>
+  <circle cx="54" cy="49" r="8" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="70" y="53" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2">DWG // HK-2026 · REV 2.0 · ENGINEERING PROFILE</text>
+  <text x="1152" y="53" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.4">CHIANG MAI · 18.7883° N, 98.9853° E</text>
+
+  <line x1="48" y1="68" x2="1152" y2="68" stroke="#1e2d44" stroke-width="1"/>
+  <line x1="48" y1="68" x2="420" y2="68" stroke="url(#bp-accent-line)" stroke-width="1.5"/>
+
+  <!-- Right-Side Architectural Schematic Ornament -->
+  <g transform="translate(910, 86)">
+    <!-- Target Circles & Crosshair -->
+    <circle cx="140" cy="76" r="68" fill="none" stroke="#1e2d44" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="140" cy="76" r="46" fill="none" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="140" cy="76" r="18" fill="#0e1624" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.2"/>
+    <line x1="58" y1="76" x2="222" y2="76" stroke="#1e2d44" stroke-width="1"/>
+    <line x1="140" y1="2" x2="140" y2="150" stroke="#1e2d44" stroke-width="1"/>
+
+    <!-- Circuit Connectors -->
+    <path d="M 48 34 L 94 34 L 124 64" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <path d="M 48 118 L 94 118 L 124 88" fill="none" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <path d="M 158 76 L 204 76" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- Node Badges -->
+    <rect x="0" y="20" width="64" height="28" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="32" y="38" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">AI/RAG</text>
+
+    <rect x="0" y="104" width="64" height="28" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="32" y="122" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">NATIVE</text>
+
+    <rect x="184" y="62" width="60" height="28" rx="4" fill="#0e1624" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="214" y="80" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">PROD</text>
+
+    <circle cx="140" cy="76" r="4" fill="#38bdf8"/>
+  </g>
+
+  <!-- Primary Identity Typography -->
+  <text x="48" y="136" fill="#f1f5f9" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.2">
+    WUNNA KYAW <tspan fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="600">// HERONKYAW</tspan>
+  </text>
+
+  <text x="48" y="176" fill="#e2e8f0" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="0.2">
+    AI Systems · Cross-Platform Mobile &amp; Native Desktop Engineer
+  </text>
+
+  <text x="48" y="208" fill="#94a3b8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    Shipping local-first Rust &amp; Tauri tooling, 1:N vision pipelines, enterprise RAG architectures, and production mobile systems.
+  </text>
+
+  <!-- Bottom Metrics Strip -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="48" y="242" width="166" height="32" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="131" y="262" text-anchor="middle" fill="#e2e8f0">5+ YRS PRODUCTION</text>
+
+    <rect x="226" y="242" width="186" height="32" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="319" y="262" text-anchor="middle" fill="#e2e8f0">200+ NFC POS DEVICES</text>
+
+    <rect x="424" y="242" width="174" height="32" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="511" y="262" text-anchor="middle" fill="#38bdf8">15 VECTOR ENGINES</text>
+
+    <rect x="610" y="242" width="176" height="32" rx="4" fill="#0e1624" stroke="#2d4263" stroke-width="1"/>
+    <text x="698" y="262" text-anchor="middle" fill="#e2e8f0">1:N BIOMETRIC STACK</text>
+  </g>
+
+  <text x="1152" y="263" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.8">https://www.wunnakyaw.dev/</text>
+</svg>
