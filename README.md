@@ -13,7 +13,7 @@
 
 <br/>
 
-> **AI Systems, Cross-Platform Mobile & Native Desktop Engineer** with **5+ years** shipping production software — from **local-first Rust + Tauri v2 developer tools** and **1:N computer vision pipelines** to **enterprise Flutter NFC POS deployments (200+ devices)** and **type-safe Next.js platforms**.
+> **AI Engineer** with **5+ years** of production **Cross-Platform Mobile** & full-stack experience — building **local-first AI developer tools**, **1:N computer vision pipelines**, **enterprise Flutter NFC POS deployments (200+ devices)**, and **type-safe Next.js platforms**.
 
 ---
 
@@ -21,10 +21,10 @@
 
 | Dimension | Production Proof & Scope |
 | :--- | :--- |
-| **Delivery Track Record** | **5+ years** shipping mobile, desktop, web, and backend systems end-to-end |
-| **Native AI Tooling** | Author of [**Modelfolio**](https://github.com/HeronKyaw/modelfolio) & [**Emvect**](https://github.com/HeronKyaw/emvect) — local-first **Tauri v2 + Rust** apps for AI gateways & **15 vector engines** |
-| **Computer Vision & RAG** | Built **1:N ArcFace + OpenCV 4 + ChromaDB** biometric system and **enterprise RAG** retrieval architectures |
-| **Hardware-Grade Mobile** | Delivered **Flutter + BLoC** & native **Swift / Kotlin** apps, including **200+ Sunmi NFC POS** terminals in production |
+| **Delivery Track Record** | **5+ years** shipping AI, cross-platform mobile, web, and backend systems end-to-end |
+| **AI Developer Tooling** | Author of [**Modelfolio**](https://github.com/HeronKyaw/modelfolio) & [**Emvect**](https://github.com/HeronKyaw/emvect) — local-first **Tauri v2 + Rust** apps for AI gateways & **15 vector engines** |
+| **Computer Vision & RAG** | Built **1:N ArcFace + OpenCV 4 + ChromaDB** biometric system and **production RAG** retrieval architectures |
+| **Cross-Platform Mobile** | Delivered **Flutter + BLoC** & native **Swift / Kotlin** apps, including **200+ Sunmi NFC POS** terminals in production |
 | **Full-Stack & Cloud** | **Next.js App Router**, **React 19**, **TypeScript**, **FastAPI**, **.NET**, **PostgreSQL / Supabase**, **MySQL**, **Cloudflare R2**, **Docker** |
 
 ---
@@ -38,7 +38,7 @@
 </div>
 
 1. **AI Systems & Vector Tooling** — Local-first vector database supervision, multi-gateway AI catalog & latency probing, **OpenCV 4 + ONNX** computer vision pipelines, and citation-grounded **Retrieval-Augmented Generation (RAG)** architectures.
-2. **Cross-Platform Mobile & Native Desktop** — **Flutter** (`BLoC`, offline ML Kit OCR, NFC POS hardware integrations across **200+ Sunmi devices**), native **Swift** & **Kotlin** (`Jetpack Compose / MVVM`), and **Tauri v2 + Rust** 3-OS native desktop applications with OS Keyring security.
+2. **Cross-Platform Mobile** — **Flutter** (`BLoC`, offline ML Kit OCR, NFC POS hardware integrations across **200+ Sunmi devices**) alongside native **Swift** & **Kotlin** (`Jetpack Compose / MVVM`) when platform-specific integrations are needed.
 3. **Full-Stack Web & Cloud** — **Next.js App Router**, **React 19**, **TypeScript**, **FastAPI**, **.NET**, **PostgreSQL / Supabase**, **MySQL**, **Cloudflare R2**, **Docker Compose**, and **GitHub Actions CI/CD**.
 
 ---
@@ -69,7 +69,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/HeronKyaw/face-recognition-engine">Face Recognition Engine (OpenCV 4)</a> · <code>FastAPI · ONNX · Flutter</code></h3>
       <p><strong>Multi-platform 1:N biometric recognition engine</strong> spanning Python inference microservices, web administration, and mobile capture.</p>
       <ul>
@@ -78,16 +78,6 @@
         <li><strong>Full-Stack Delivery:</strong> Containerized with <strong>Docker Compose</strong> alongside a <strong>Next.js</strong> dashboard and <strong>Flutter</strong> mobile client.</li>
       </ul>
       <p><a href="https://github.com/HeronKyaw/face-recognition-engine"><strong>Repository →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Enterprise RAG Knowledge System · <code>Private / Unreleased</code></h3>
-      <p><strong>Architectural capability overview</strong> of a production Retrieval-Augmented Generation platform engineered for grounded enterprise Q&amp;A.</p>
-      <ul>
-        <li><strong>Modular Ingestion:</strong> Automated document parsing, normalization, and structure-aware semantic chunking with metadata preservation.</li>
-        <li><strong>Hybrid Retrieval:</strong> Dense vector search combined with metadata filtering and relevance reranking for high-precision context assembly.</li>
-        <li><strong>Grounded Synthesis &amp; Isolation:</strong> Citation-backed LLM responses, retrieval evaluation harness, and strict role-scoped access boundaries.</li>
-      </ul>
-      <p><em>Non-confidential architectural summary · Private enterprise work</em></p>
     </td>
   </tr>
 </table>
@@ -113,15 +103,15 @@
 | :--- | :--- |
 | **Languages** | `Rust` · `Python` · `TypeScript` · `Dart` · `Swift` · `Kotlin` · `C# (.NET)` · `SQL` |
 | **AI & Vector Systems** | `ONNX Runtime` · `OpenCV 4` · `MediaPipe` · `ChromaDB` · `Qdrant` · `pgvector` · `LanceDB` · `RAG Pipelines` · `Ollama` |
-| **Mobile & Native Desktop** | `Flutter (BLoC)` · `Tauri v2` · `Jetpack Compose` · `SwiftUI` · `Google ML Kit` · `Sunmi NFC POS SDK` |
-| **Web & Backend** | `Next.js (App Router)` · `React 19` · `FastAPI` · `.NET` · `Tailwind CSS` · `Tiptap` |
+| **Cross-Platform Mobile** | `Flutter (BLoC)` · `Google ML Kit` · `Sunmi NFC POS SDK` · `Jetpack Compose` · `SwiftUI` |
+| **Web & Backend** | `Next.js (App Router)` · `React 19` · `FastAPI` · `.NET` · `Tauri v2` · `Tailwind CSS` · `Tiptap` |
 | **Data, Storage & Ops** | `PostgreSQL` · `Supabase` · `MySQL` · `SQLite` · `Cloudflare R2` · `Docker Compose` · `GitHub Actions` · `Linux` |
 
 ---
 
 ### `CTA // 06` — Let's Build High-Impact Systems
 
-Open to **Senior / Staff Mobile, AI Systems, and Full-Stack Engineering** roles as well as **technical architecture consulting**.
+Open to **AI Engineer**, **Senior / Staff Cross-Platform Mobile**, and **Full-Stack Engineering** roles as well as **technical architecture consulting**.
 
 - **Portfolio & Case Studies:** [https://www.wunnakyaw.dev/](https://www.wunnakyaw.dev/)
 - **LinkedIn:** [https://www.linkedin.com/in/wunnakyaw11/](https://www.linkedin.com/in/wunnakyaw11/)
